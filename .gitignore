@@ -1,0 +1,14 @@
+cache/
+.vscode/
+txadmin.bat
+nofxsaves/
+ignore/
+imgui.ini
+mysql_login.cfg
+licence.cfg
+node_modules
+escrow/
+*.txt
+list.md
+examples.md
+.gitmodules
